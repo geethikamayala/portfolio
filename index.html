@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Geethika Mayalavarapu — Creative Strategist</title>
+  <meta name="description" content="Geethika Mayalavarapu — Creative Strategist (copy-focused). Data-driven ad creative, UGC scripts, landing page copy & AI-assisted workflows."/>
+  <meta name="author" content="Geethika Mayalavarapu" />
+  <link rel="icon" href="data:," />
+  <style>
+    /* ---- Base / Reset ---- */
+    :root{
+      --bg:#ffffff;
+      --text:#0b0b0b;
+      --muted:#6b6b6b;
+      --accent:#0a84ff; /* subtle electric blue accent - change if needed */
+      --card:#f7f7f7;
+      --radius:12px;
+      --mono: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    html,body{height:100%}
+    body{
+      font-family:var(--mono);
+      background:var(--bg);
+      color:var(--text);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+    }
+    a{color:var(--accent);text-decoration:none}
+    img{max-width:100%;display:block}
+    .container{max-width:1100px;margin:0 auto;padding:40px 24px}
+    header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:10px 0}
+    .brand{font-weight:700;font-size:18px;letter-spacing:-0.02em}
+    .subtle{color:var(--muted);font-size:13px}
+    nav{display:flex;gap:16px;align-items:center}
+    button.cta{background:var(--text);color:white;padding:10px 14px;border-radius:10px;border:none;cursor:pointer;font-weight:600}
+    /* ---- Hero ---- */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:40px;align-items:center;padding:60px 0}
+    .headline{font-size:36px;font-weight:800;line-height:1.02}
+    .lead{margin-top:18px;color:var(--muted);font-size:16px}
+    .badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+    .pill{background:transparent;border:1px solid #e6e6e6;padding:8px 10px;border-radius:999px;font-size:13px;color:var(--muted)}
+    .hero-right{background:var(--card);padding:22px;border-radius:14px;box-shadow:0 6px 18px rgba(12,12,12,0.04)}
+    .hero-metrics{display:flex;gap:12px;justify-content:space-between}
+    .metric{flex:1;text-align:center;padding:8px 6px}
+    .metric h3{font-size:20px;margin-bottom:6px}
+    .small{font-size:13px;color:var(--muted)}
+    /* ---- Sections ---- */
+    section{padding:48px 0;border-top:1px solid #f0f0f0}
+    h2.section-title{font-size:20px;margin-bottom:18px;font-weight:700}
+    .about-grid{display:flex;gap:32px;align-items:flex-start}
+    .about-copy{flex:1}
+    .video-placeholder{width:380px;height:230px;background:#eaeaea;border-radius:12px;display:flex;align-items:center;justify-content:center;color:var(--muted);font-weight:600}
+    /* ---- Case studies single row ---- */
+    .case-row{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .case-card{background:linear-gradient(180deg,#fff,#fbfbfb);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(12,12,12,0.03)}
+    .case-card h4{font-size:16px;margin-bottom:8px}
+    .badge-row{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
+    .small-badge{background:transparent;border:1px solid #efefef;padding:6px 8px;border-radius:999px;font-size:12px;color:var(--muted)}
+    .case-meta{display:flex;gap:12px;flex-wrap:wrap;color:var(--muted);font-size:13px;margin-top:10px}
+    /* ---- Workflow / AI ---- */
+    .flow{display:flex;gap:12px;flex-wrap:wrap}
+    .flow-step{background:#fff;padding:12px 14px;border-radius:10px;border:1px solid #f1f1f1;font-weight:600;font-size:13px}
+    .tools{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+    .tool{padding:6px 10px;border-radius:999px;border:1px dashed #eee;font-size:13px;color:var(--muted)}
+    /* ---- 500+ ads ---- */
+    .big-figure{font-size:44px;font-weight:800}
+    .micro{color:var(--muted);margin-top:8px}
+    .thumbs{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:14px}
+    .thumb{height:60px;background:#f3f3f3;border-radius:8px}
+    /* ---- Skills & CTA ---- */
+    .skill-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    .skill{background:#fff;padding:12px;border-radius:10px;border:1px solid #f1f1f1;font-weight:600}
+    footer{padding:40px 0;border-top:1px solid #f0f0f0;margin-top:20px}
+    .contact{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+    .social{display:flex;gap:10px}
+    /* ---- Responsive ---- */
+    @media (max-width:980px){
+      .hero{grid-template-columns:1fr;gap:22px}
+      .case-row{grid-template-columns:1fr}
+      .hero-right{order:2}
+      .thumbs{grid-template-columns:repeat(3,1fr)}
+      .skill-grid{grid-template-columns:repeat(2,1fr)}
+    }
+    @media (max-width:520px){
+      .hero{padding:22px 0}
+      .headline{font-size:26px}
+      .big-figure{font-size:34px}
+      .thumbs{grid-template-columns:repeat(2,1fr)}
+      .skill-grid{grid-template-columns:1fr}
+    }
+    /* subtle animations */
+    .fade{opacity:0;transform:translateY(8px);transition:all .5s ease}
+    .show{opacity:1;transform:translateY(0)}
+    .muted-cta{background:transparent;border:1px solid #e6e6e6;padding:8px 10px;border-radius:999px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <div class="brand">Geethika Mayalavarapu</div>
+        <div class="subtle">Creative Strategist (Copy-Focused)</div>
+      </div>
+      <nav>
+        <a class="subtle" href="#work">Work</a>
+        <a class="subtle" href="#ai">AI</a>
+        <a class="subtle" href="#ads">500+ Ads</a>
+        <a class="subtle" href="#contact">Contact</a>
+        <a class="cta" href="#contact">Get in touch</a>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div>
+        <div class="headline">Creative Strategist who turns data into scroll-stopping ads.</div>
+        <div class="lead">I write hooks, scripts, and landing page copy that performs — for D2C skincare, dating & career coaches, and niche lifestyle brands. I pair creative intuition with real performance metrics to scale campaigns.</div>
+
+        <div class="badges" style="margin-top:18px">
+          <div class="pill">D2C</div><div class="pill">Dating Coaches</div><div class="pill">Career Coaches</div>
+          <div class="pill">Occult Lifestyle</div><div class="pill">Skincare</div><div class="pill">Performance Copy</div>
+        </div>
+
+        <div style="margin-top:22px;display:flex;gap:12px">
+          <a class="muted-cta" href="#work">View Case Studies</a>
+          <a class="cta" href="mailto:mayalavarapugeethika@gmail.com">Email Me</a>
+        </div>
+
+      </div>
+
+      <aside class="hero-right">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">
+          <div style="font-weight:700">Quick Stats</div>
+          <div style="font-size:13px;color:var(--muted)">Updated • 2025</div>
+        </div>
+        <div class="hero-metrics">
+          <div class="metric">
+            <h3>500+</h3>
+            <div class="small">Ads created (12 months)</div>
+          </div>
+          <div class="metric">
+            <h3>₹1L+</h3>
+            <div class="small">Weekly scaling creatives</div>
+          </div>
+          <div class="metric">
+            <h3>42%+</h3>
+            <div class="small">Top Hook Rate</div>
+          </div>
+        </div>
+
+        <div style="margin-top:14px;font-size:13px;color:var(--muted)">
+          <div><strong>Email:</strong> mayalavarapugeethika@gmail.com</div>
+          <div style="margin-top:6px"><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/geethika-mayalavarapu-77a88333b" target="_blank">geethika-mayalavarapu</a></div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="container">
+        <h2 class="section-title">Meet the brain behind the clicks</h2>
+        <div class="about-grid">
+          <div class="about-copy">
+            <p style="font-weight:700;margin-bottom:10px">Hi — I’m <strong>Geethika Mayalavarapu</strong>. I’m a creative strategist focused on copy, funnels, and performance.</p>
+            <p class="subtle" style="margin-bottom:10px">I blend audience psychology, hook-first writing, and metric-driven iteration to build creatives that scale. I write UGC scripts, static copy, landing pages, and creative briefs — and then I read the data to decide what to scale.</p>
+
+            <ul style="margin-top:12px;color:var(--muted);list-style:disc;padding-left:18px">
+              <li>Work across: D2C Skincare, Dating & Career Coaches, Occult & Lifestyle</li>
+              <li>Specialise in: Hook-first scripts, landing page copy, CRO & creative direction</li>
+              <li>AI-enabled workflow: Prompt engineering + LLM assisted ideation + visual concepting</li>
+            </ul>
+
+            <div style="margin-top:16px">
+              <a class="muted-cta" href="#ai">See AI Workflow</a>
+              <a class="muted-cta" href="#work" style="margin-left:10px">See Case Studies</a>
+            </div>
+          </div>
+
+          <div style="display:flex;flex-direction:column;gap:12px;align-items:flex-end">
+            <div class="video-placeholder">Video intro placeholder</div>
+            <div style="font-size:13px;color:var(--muted);text-align:right">Short 30–60s video introduces you, your USP and invites people to view case studies.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CASE STUDIES (SINGLE SLIDE) -->
+    <section id="work">
+      <div class="container">
+        <h2 class="section-title">Creative That Scaled — Backed By Data</h2>
+        <p class="subtle" style="margin-bottom:18px">3 campaigns. 3 audiences. One common outcome — optimized creatives that beat benchmarks and scaled hard.</p>
+
+        <div class="case-row" role="list">
+          <!-- LOVE SCHOOL -->
+          <article class="case-card" role="listitem">
+            <h4>Love School — Dating Coach</h4>
+            <div class="small" style="margin-bottom:6px">Goal: L1 Workshop registrations • Target CPA ₹900</div>
+            <div class="badge-row">
+              <div class="small-badge">₹820 CPA (achieved)</div>
+              <div class="small-badge">₹2,40,000+ spend</div>
+              <div class="small-badge">42.15% Hook Rate</div>
+              <div class="small-badge">1.62% CTR</div>
+            </div>
+            <p class="case-meta" style="margin-top:10px">Role: Angle → Copy → Script → Edit Direction → Optimization → Scaling</p>
+            <p class="subtle" style="margin-top:10px">Why it worked: Clear benefit-first hook, strong narrative arc, and iterative creative testing. Includes winning video creative (embed in live site).</p>
+          </article>
+
+          <!-- CAREER COACH -->
+          <article class="case-card">
+            <h4>Career Coach — Bollywood Angle Campaign</h4>
+            <div class="small" style="margin-bottom:6px">Strategy: Relatable movie hooks mapped to job pain points</div>
+            <div class="badge-row">
+              <div class="small-badge">₹1,00,000+ spend (1 week)</div>
+              <div class="small-badge">1.12% CTR</div>
+              <div class="small-badge">Static & Script-led scaling</div>
+            </div>
+            <p class="case-meta" style="margin-top:10px">Role: Angle creation → Copy → Visual direction → Testing → Iteration</p>
+            <p class="subtle" style="margin-top:10px">Why it worked: Cultural relatability + instantly recognisable anchors made the ads scroll-stopping and shareable.</p>
+          </article>
+
+          <!-- D2C SKINCARE -->
+          <article class="case-card">
+            <h4>D2C Skincare</h4>
+            <div class="small" style="margin-bottom:6px">Goal: Profit-driven scaling</div>
+            <div class="badge-row">
+              <div class="small-badge">3+ ROAS</div>
+              <div class="small-badge">Audience-led creative testing</div>
+            </div>
+            <p class="case-meta" style="margin-top:10px">Role: Creative strategy → Messaging → Hooks → Copy → Performance reviews</p>
+            <p class="subtle" style="margin-top:10px">Why it worked: Product belief stacking + clear offer & social proof in the funnel. Landing page messaging optimized for ATC → Purchase flow.</p>
+          </article>
+        </div>
+
+        <div style="margin-top:16px;display:flex;gap:12px;align-items:center">
+          <a class="muted-cta" href="#portfolio">See more work</a>
+          <a class="cta" href="mailto:mayalavarapugeethika@gmail.com">Let's collaborate</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- AI WORKFLOW -->
+    <section id="ai">
+      <div class="container">
+        <h2 class="section-title">How I use AI in my workflow</h2>
+        <p class="subtle">AI accelerates ideation, not the strategy. I combine LLMs with performance data to produce repeatable creative systems.</p>
+
+        <div style="margin-top:18px" class="flow">
+          <div class="flow-step">Insight Mining<br><span class="small" style="font-weight:500;color:var(--muted)">Perplexity • Meta Library • ChatGPT</span></div>
+          <div class="flow-step">Angles & Hooks<br><span class="small" style="font-weight:500;color:var(--muted)">ChatGPT • Claude</span></div>
+          <div class="flow-step">Copy & Scripts<br><span class="small" style="font-weight:500;color:var(--muted)">Jasper • ChatGPT</span></div>
+          <div class="flow-step">Creative Direction<br><span class="small" style="font-weight:500;color:var(--muted)">MidJourney • Runway • CapCut</span></div>
+          <div class="flow-step">Iterate & Scale<br><span class="small" style="font-weight:500;color:var(--muted)">Data + Prompt tweaks</span></div>
+        </div>
+
+        <div style="margin-top:18px" class="tools">
+          <div class="tool">ChatGPT</div>
+          <div class="tool">Claude</div>
+          <div class="tool">Perplexity</div>
+          <div class="tool">Jasper</div>
+          <div class="tool">MidJourney</div>
+          <div class="tool">Runway</div>
+          <div class="tool">CapCut AI</div>
+        </div>
+
+        <p class="subtle" style="margin-top:12px">Examples: I build angle libraries with prompts, generate 20+ hook variations per idea, and use iterative prompt engineering to refine copy for CTR & hook performance.</p>
+      </div>
+    </section>
+
+    <!-- 500+ ads -->
+    <section id="ads">
+      <div class="container">
+        <h2 class="section-title">500+ Ads Created — The output that taught me to scale</h2>
+        <div style="display:flex;gap:24px;align-items:center;flex-wrap:wrap">
+          <div>
+            <div class="big-figure">500+</div>
+            <div class="micro">ads built in 12 months — UGC, statics, reels, scripts, and landing pages.</div>
+            <div style="margin-top:12px;color:var(--muted)">Volume taught me rapid testing frameworks, creative fatigue detection, and how to read hook signals to scale spend.</div>
+          </div>
+
+          <div style="flex:1;min-width:220px">
+            <div class="thumbs">
+              <div class="thumb"></div>
+              <div class="thumb"></div>
+              <div class="thumb"></div>
+              <div class="thumb"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <div class="container">
+        <h2 class="section-title">Core Skills & Toolkit</h2>
+        <div class="skill-grid" style="margin-top:12px">
+          <div class="skill">Performance Copywriting & Hooks</div>
+          <div class="skill">Landing Page Copy & CRO</div>
+          <div class="skill">Creative Strategy & Direction</div>
+          <div class="skill">AI Prompt Engineering</div>
+          <div class="skill">Ad Scriptwriting (UGC & Reels)</div>
+          <div class="skill">Creative Data Analysis (CTR, Hook, CPA, ROAS)</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <footer id="contact">
+      <div class="container">
+        <h2 class="section-title">Let’s build ads that convert</h2>
+        <div class="contact">
+          <div>
+            <div style="font-weight:700">Hire / Collaborate</div>
+            <div style="color:var(--muted);margin-top:6px">mayalavarapugeethika@gmail.com</div>
+            <div style="color:var(--muted);margin-top:4px"><a href="https://www.linkedin.com/in/geethika-mayalavarapu-77a88333b" target="_blank">LinkedIn</a></div>
+          </div>
+
+          <div style="margin-left:auto;display:flex;gap:10px;align-items:center">
+            <a class="muted-cta" href="mailto:mayalavarapugeethika@gmail.com">Email</a>
+            <a class="muted-cta" href="https://www.linkedin.com/in/geethika-mayalavarapu-77a88333b" target="_blank">LinkedIn</a>
+            <a class="cta" href="#home">Back to top</a>
+          </div>
+        </div>
+
+        <div style="margin-top:22px;color:var(--muted);font-size:13px">© <strong>Geethika Mayalavarapu</strong> — Creative Strategist (Copy-Focused) • Built with intent & AI</div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // small scroll-trigger for fade-in
+    function reveal(){
+      document.querySelectorAll('.fade').forEach(el=>{
+        const rect = el.getBoundingClientRect()
+        if(rect.top < window.innerHeight - 60) el.classList.add('show')
+      })
+    }
+    window.addEventListener('scroll',reveal)
+    window.addEventListener('load',()=>{
+      document.querySelectorAll('.fade').forEach((el,i)=>setTimeout(()=>el.classList.add('show'), 100*i))
+    })
+  </script>
+</body>
+</html>
